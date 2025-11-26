@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NamibiaSports - Your Premier Sports Destination</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-wrapper">
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="menuToggle" title="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar-nav" id="sidebar">
+            <div class="logo-compact">
+                <i class="fas fa-futbol"></i>
+                NamibiaSports
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item active">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="headlines.html" class="nav-item">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Headlines</span>
+                </a>
+                <a href="players.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Players</span>
+                </a>
+                <a href="teams.html" class="nav-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Teams</span>
+                </a>
+                <a href="stats.html" class="nav-item">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Statistics</span>
+                </a>
+                <a href="community.html" class="nav-item">
+                    <i class="fas fa-users-cog"></i>
+                    <span>Community</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content-area">
+            <!-- Header -->
+            <header class="main-header">
+                <div class="header-top">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search headlines, athletes, fixtures...">
+                    </div>
+                    <div class="header-icons">
+                        <button class="icon-btn" title="Notifications">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-badge">3</span>
+                        </button>
+                        <button class="icon-btn" title="Profile">
+                            <i class="fas fa-user-circle"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Hero Section - Top of F-Pattern -->
+            <section class="hero-banner">
+                <div class="hero-content">
+                    <div class="hero-label">Breaking News</div>
+                    <h1 class="hero-title">Namibia Qualifies for AFCON Quarterfinals</h1>
+                    <p class="hero-excerpt">The Brave Warriors secure historic victory against Ghana in thrilling match
+                        that went into extra time.</p>
+                    <div class="hero-actions">
+                        <a href="#" class="btn btn-primary">Read Full Story</a>
+                        <a href="#" class="btn btn-secondary">Watch Highlights</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Primary Content Area - Following F-Pattern -->
+            <div class="content-container">
+                <!-- Left Column - Main Content (F-Pattern focus) -->
+                <div class="main-content-column">
+                    <!-- Breaking News Section -->
+                    <section class="breaking-news">
+                        <h2 class="section-title">
+                            <i class="fas fa-bolt"></i>
+                            Breaking News
+                        </h2>
+                        <div class="breaking-news-grid">
+                            <article class="breaking-news-card">
+                                <div class="news-tag football">Football</div>
+                                <h3 class="news-title">New Coach for Brave Warriors Announced</h3>
+                                <p class="news-excerpt">Former national team player takes over as head coach ahead of
+                                    World Cup qualifiers.</p>
+                                <div class="news-meta">
+                                    <span class="news-time">1 hour ago</span>
+                                    <span class="news-views"><i class="far fa-eye"></i> 2.4k</span>
+                                </div>
+                            </article>
+                            <article class="breaking-news-card">
+                                <div class="news-tag athletics">Athletics</div>
+                                <h3 class="news-title">Christine Mboma Sets New Record</h3>
+                                <p class="news-excerpt">Olympic silver medalist breaks national record in 200m at
+                                    Diamond League.</p>
+                                <div class="news-meta">
+                                    <span class="news-time">3 hours ago</span>
+                                    <span class="news-views"><i class="far fa-eye"></i> 1.8k</span>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+                    <section class="featured-stories">
+                        <div class="section-header">
+                            <h2 class="section-title">Featured Stories</h2>
+                            <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="stories-grid">
+                            <article class="story-card">
+                                <img src="https://via.placeholder.com/400x250/333333/ff7b00?text=Rugby" alt="Rugby"
+                                    class="story-image">
+                                <div class="story-content">
+                                    <div class="story-tag rugby">Rugby</div>
+                                    <h3 class="story-title">Welwitschias Prepare for International Test</h3>
+                                    <p class="story-excerpt">National rugby team begins intensive training camp ahead of
+                                        upcoming test matches.</p>
+                                    <div class="story-meta">
+                                        <span class="author">By John Smith</span>
+                                        <span class="date">Dec 15, 2024</span>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="story-card">
+                                <img src="https://via.placeholder.com/400x250/333333/ff7b00?text=Basketball"
+                                    alt="Basketball" class="story-image">
+                                <div class="story-content">
+                                    <div class="story-tag basketball">Basketball</div>
+                                    <h3 class="story-title">Local League Expands to 12 Teams</h3>
+                                    <p class="story-excerpt">Namibia Basketball Federation announces expansion with two
+                                        new teams joining premier league.</p>
+                                    <div class="story-meta">
+                                        <span class="author">By Sarah Johnson</span>
+                                        <span class="date">Dec 14, 2024</span>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="story-card">
+                                <img src="https://via.placeholder.com/400x250/333333/ff7b00?text=Cricket" alt="Cricket"
+                                    class="story-image">
+                                <div class="story-content">
+                                    <div class="story-tag cricket">Cricket</div>
+                                    <h3 class="story-title">Eagles Soar in Regional Tournament</h3>
+                                    <p class="story-excerpt">Namibia cricket team dominates regional competition with
+                                        unbeaten streak.</p>
+                                    <div class="story-meta">
+                                        <span class="author">By David Brown</span>
+                                        <span class="date">Dec 13, 2024</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <!-- Latest News - Vertical scanning area -->
+                    <section class="latest-news">
+                        <div class="section-header">
+                            <h2 class="section-title">Latest News</h2>
+                            <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="news-list">
+                            <article class="news-item">
+                                <div class="news-content">
+                                    <div class="news-tag-small football">Football</div>
+                                    <h3 class="news-title">Transfer Window: Local Clubs Active</h3>
+                                    <p class="news-excerpt">Premier League clubs make strategic signings ahead of new
+                                        season.</p>
+                                    <div class="news-meta">
+                                        <span class="news-time">5 hours ago</span>
+                                        <span class="news-views"><i class="far fa-eye"></i> 924</span>
+                                    </div>
+                                </div>
+                                <img src="https://via.placeholder.com/120x80/333333/ff7b00?text=Transfer" alt="Transfer"
+                                    class="news-thumb">
+                            </article>
+                            <article class="news-item">
+                                <div class="news-content">
+                                    <div class="news-tag-small athletics">Athletics</div>
+                                    <h3 class="news-title">Youth Development Program Launched</h3>
+                                    <p class="news-excerpt">New initiative to identify and nurture young athletic talent
+                                        across Namibia.</p>
+                                    <div class="news-meta">
+                                        <span class="news-time">7 hours ago</span>
+                                        <span class="news-views"><i class="far fa-eye"></i> 756</span>
+                                    </div>
+                                </div>
+                                <img src="https://via.placeholder.com/120x80/333333/ff7b00?text=Youth" alt="Youth"
+                                    class="news-thumb">
+                            </article>
+                            <article class="news-item">
+                                <div class="news-content">
+                                    <div class="news-tag-small rugby">Rugby</div>
+                                    <h3 class="news-title">School Rugby Tournament Finals</h3>
+                                    <p class="news-excerpt">Windhoek High School claims national schools rugby
+                                        championship in thrilling final.</p>
+                                    <div class="news-meta">
+                                        <span class="news-time">1 day ago</span>
+                                        <span class="news-views"><i class="far fa-eye"></i> 1.2k</span>
+                                    </div>
+                                </div>
+                                <img src="https://via.placeholder.com/120x80/333333/ff7b00?text=School" alt="School"
+                                    class="news-thumb">
+                            </article>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Right Column - Sidebar (Secondary content) -->
+                <aside class="sidebar-column">
+                    <!-- Live Scores -->
+                    <section class="live-scores-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-running"></i>
+                            Live Scores
+                        </h3>
+                        <div class="live-match">
+                            <div class="teams">
+                                <div class="team">
+                                    <span class="team-name">African Stars</span>
+                                    <span class="team-score">2</span>
+                                </div>
+                                <div class="team">
+                                    <span class="team-name">Black Africa</span>
+                                    <span class="team-score">1</span>
+                                </div>
+                            </div>
+                            <div class="match-status live">Live 75'</div>
+                        </div>
+                        <div class="upcoming-match">
+                            <div class="teams">
+                                <div class="team">
+                                    <span class="team-name">Civics FC</span>
+                                </div>
+                                <div class="team">
+                                    <span class="team-name">Orlando Pirates</span>
+                                </div>
+                            </div>
+                            <div class="match-time">Tomorrow, 15:00</div>
+                        </div>
+                    </section>
+
+                    <!-- Top Headlines -->
+                    <section class="headlines-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-newspaper"></i>
+                            Top Headlines
+                        </h3>
+                        <ul class="headlines-list">
+                            <li class="headline-item">
+                                <a href="#" class="headline-link">Brave Warriors Captain Announces Retirement</a>
+                                <span class="headline-time">2 hours ago</span>
+                            </li>
+                            <li class="headline-item">
+                                <a href="#" class="headline-link">New Sports Complex to Open in Windhoek</a>
+                                <span class="headline-time">4 hours ago</span>
+                            </li>
+                            <li class="headline-item">
+                                <a href="#" class="headline-link">Namibia Cricket Team Wins Regional Tournament</a>
+                                <span class="headline-time">6 hours ago</span>
+                            </li>
+                            <li class="headline-item">
+                                <a href="#" class="headline-link">Local Basketball League Expands to 12 Teams</a>
+                                <span class="headline-time">1 day ago</span>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <!-- Most Watched -->
+                    <section class="most-watched-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-fire"></i>
+                            Most Watched
+                        </h3>
+                        <div class="video-list">
+                            <div class="video-item">
+                                <img src="https://via.placeholder.com/80x60/333333/ff7b00?text=AFCON" alt="Video"
+                                    class="video-thumb">
+                                <div class="video-info">
+                                    <a href="#" class="video-title">AFCON Highlights: Namibia vs Ghana</a>
+                                    <span class="video-views">45.2K views</span>
+                                </div>
+                            </div>
+                            <div class="video-item">
+                                <img src="https://via.placeholder.com/80x60/333333/ff7b00?text=Interview" alt="Video"
+                                    class="video-thumb">
+                                <div class="video-info">
+                                    <a href="#" class="video-title">Interview with Olympic Medalist</a>
+                                    <span class="video-views">32.7K views</span>
+                                </div>
+                            </div>
+                            <div class="video-item">
+                                <img src="https://via.placeholder.com/80x60/333333/ff7b00?text=Training" alt="Video"
+                                    class="video-thumb">
+                                <div class="video-info">
+                                    <a href="#" class="video-title">Behind the Scenes: Welwitschias Training</a>
+                                    <span class="video-views">28.9K views</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Social Media Feed -->
+                    <section class="social-feed-widget">
+                        <div class="widget-header">
+                            <h3 class="widget-title">
+                                <i class="fas fa-share-alt"></i>
+                                Follow Us
+                            </h3>
+                            <button class="refresh-btn" id="refreshFeedBtn" title="Refresh updates">
+                                <i class="fas fa-sync-alt"></i>
+                            </button>
+                        </div>
+                        <div class="social-follow-buttons">
+                            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                                class="social-follow-btn twitter-btn" title="Follow on Twitter">
+                                <i class="fab fa-twitter"></i>
+                                <span>@NamibiaSports</span>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                                class="social-follow-btn instagram-btn" title="Follow on Instagram">
+                                <i class="fab fa-instagram"></i>
+                                <span>@NamibiaSports</span>
+                            </a>
+                            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer"
+                                class="social-follow-btn facebook-btn" title="Follow on Facebook">
+                                <i class="fab fa-facebook"></i>
+                                <span>NamibiaSports</span>
+                            </a>
+                        </div>
+                        <div id="social-feed-container" class="social-feed-container">
+                            <p class="social-feed-loading">Loading live updates...</p>
+                        </div>
+                    </section>
+
+                    <!-- Newsletter -->
+                    <section class="newsletter-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-envelope"></i>
+                            Stay Updated
+                        </h3>
+                        <p class="newsletter-text">Get the latest sports news delivered to your inbox daily.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" class="newsletter-input">
+                            <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                        </form>
+                    </section>
+                </aside>

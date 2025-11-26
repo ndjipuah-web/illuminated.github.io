@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NamibiaSports - Interviews</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pages-styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-wrapper">
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="menuToggle" title="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar-nav" id="sidebar">
+            <div class="logo-compact">
+                <i class="fas fa-futbol"></i>
+                NamibiaSports
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="headlines.html" class="nav-item">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Headlines</span>
+                </a>
+                <a href="interviews.html" class="nav-item active">
+                    <i class="fas fa-microphone"></i>
+                    <span>Interviews</span>
+                </a>
+                <a href="players.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Players</span>
+                </a>
+                <a href="teams.html" class="nav-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Teams</span>
+                </a>
+                <a href="stats.html" class="nav-item">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Statistics</span>
+                </a>
+                <a href="community.html" class="nav-item">
+                    <i class="fas fa-users-cog"></i>
+                    <span>Community</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content-area">
+            <!-- Header -->
+            <header class="main-header">
+                <div class="header-top">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search interviews...">
+                    </div>
+                    <div class="header-icons">
+                        <button class="icon-btn" title="Notifications">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-badge">5</span>
+                        </button>
+                        <button class="icon-btn" title="Profile">
+                            <i class="fas fa-user-circle"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Hero Section -->
+            <section class="hero-banner">
+                <div class="hero-content">
+                    <div class="hero-label">Exclusive Interviews</div>
+                    <h1 class="hero-title">One-on-One with Namibian Athletes</h1>
+                    <p class="hero-excerpt">Hear directly from the stars about their journey, challenges, and dreams.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Main Content -->
+            <div class="content-container">
+                <div class="main-content-column">
+                    <!-- Interview Cards -->
+                    <section class="interviews-section">
+                        <article class="interview-card">
+                            <div class="interview-header">
+                                <img src="https://via.placeholder.com/80/ff7b00/ffffff?text=Player"
+                                    alt="Shalulile Petrus" class="interview-avatar">
+                                <div class="interview-meta">
+                                    <h3 class="interview-subject">Shalulile Petrus</h3>
+                                    <p class="interview-role">Professional Footballer - Striker</p>
+                                    <span class="interview-date"><i class="fas fa-calendar"></i> 22 Nov 2025</span>
+                                </div>
+                            </div>
+                            <div class="interview-content">
+                                <h4 class="interview-title">"My Journey to International Football"</h4>
+                                <p class="interview-excerpt">Shalulile Petrus sits down with us to discuss his
+                                    remarkable rise from local clubs to becoming one of Africa's most prolific strikers.
+                                    Learn about his training regimen, mental preparation, and future ambitions.</p>
+                                <div class="interview-excerpt-list">
+                                    <ul>
+                                        <li>Early career breakthrough moments</li>
+                                        <li>Challenges of playing at elite level</li>
+                                        <li>Hopes for African Cup of Nations</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-primary">Read Full Interview</button>
+                            </div>
+                        </article>
+
+                        <article class="interview-card">
+                            <div class="interview-header">
+                                <img src="https://via.placeholder.com/80/ff7b00/ffffff?text=Athlete"
+                                    alt="Christine Mboma" class="interview-avatar">
+                                <div class="interview-meta">
+                                    <h3 class="interview-subject">Christine Mboma</h3>
+                                    <p class="interview-role">Olympic Sprinter - 400m/800m</p>
+                                    <span class="interview-date"><i class="fas fa-calendar"></i> 20 Nov 2025</span>
+                                </div>
+                            </div>
+                            <div class="interview-content">
+                                <h4 class="interview-title">"Breaking Records and Setting New Standards"</h4>
+                                <p class="interview-excerpt">Olympic medalist Christine Mboma talks about her incredible
+                                    athletic journey, world records, and what it means to represent Namibia on the
+                                    global stage.</p>
+                                <div class="interview-excerpt-list">
+                                    <ul>
+                                        <li>Training and recovery secrets</li>
+                                        <li>Olympic experience highlights</li>
+                                        <li>Advice for young athletes</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-primary">Read Full Interview</button>
+                            </div>
+                        </article>
+
+                        <article class="interview-card">
+                            <div class="interview-header">
+                                <img src="https://via.placeholder.com/80/ff7b00/ffffff?text=Coach"
+                                    alt="Johan Grobbelaar" class="interview-avatar">
+                                <div class="interview-meta">
+                                    <h3 class="interview-subject">Johan Grobbelaar</h3>
+                                    <p class="interview-role">Namibia Rugby Coach</p>
+                                    <span class="interview-date"><i class="fas fa-calendar"></i> 18 Nov 2025</span>
+                                </div>
+                            </div>
+                            <div class="interview-content">
+                                <h4 class="interview-title">"Building a Winning Rugby Culture"</h4>
+                                <p class="interview-excerpt">National rugby coach Johan Grobbelaar discusses his vision
+                                    for the Welwitschias, team strategy, and how he's developing the next generation of
+                                    rugby champions.</p>
+                                <div class="interview-excerpt-list">
+                                    <ul>
+                                        <li>Coaching philosophy and approach</li>
+                                        <li>Team strengths and development areas</li>
+                                        <li>Tournament preparation strategy</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-primary">Read Full Interview</button>
+                            </div>
+                        </article>
+
+                        <article class="interview-card">
+                            <div class="interview-header">
+                                <img src="https://via.placeholder.com/80/ff7b00/ffffff?text=Player" alt="Dan Sheehan"
+                                    class="interview-avatar">
+                                <div class="interview-meta">
+                                    <h3 class="interview-subject">Dan Sheehan</h3>
+                                    <p class="interview-role">Professional Cricketer - All-rounder</p>
+                                    <span class="interview-date"><i class="fas fa-calendar"></i> 15 Nov 2025</span>
+                                </div>
+                            </div>
+                            <div class="interview-content">
+                                <h4 class="interview-title">"Cricket Excellence in Southern Africa"</h4>
+                                <p class="interview-excerpt">Cricketer Dan Sheehan shares his insights on professional
+                                    cricket in Namibia, international competitions, and his passion for growing the
+                                    sport.</p>
+                                <div class="interview-excerpt-list">
+                                    <ul>
+                                        <li>Path to professional cricket</li>
+                                        <li>International cricket exposure</li>
+                                        <li>Future cricket tournaments</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-primary">Read Full Interview</button>
+                            </div>
+                        </article>
+
+                        <article class="interview-card">
+                            <div class="interview-header">
+                                <img src="https://via.placeholder.com/80/ff7b00/ffffff?text=Player" alt="Trevon Nead"
+                                    class="interview-avatar">
+                                <div class="interview-meta">
+                                    <h3 class="interview-subject">Trevon Nead</h3>
+                                    <p class="interview-role">Professional Basketball Player</p>
+                                    <span class="interview-date"><i class="fas fa-calendar"></i> 12 Nov 2025</span>
+                                </div>
+                            </div>
+                            <div class="interview-content">
+                                <h4 class="interview-title">"Growing Basketball in Namibia"</h4>
+                                <p class="interview-excerpt">Basketball star Trevon Nead discusses his journey to
+                                    professional basketball and his mission to elevate the sport across Namibia.</p>
+                                <div class="interview-excerpt-list">
+                                    <ul>
+                                        <li>Basketball career milestones</li>
+                                        <li>International opportunities</li>
+                                        <li>Grassroots development programs</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-primary">Read Full Interview</button>
+                            </div>
+                        </article>
+
+                        <article class="interview-card">
+                            <div class="interview-header">
+                                <img src="https://via.placeholder.com/80/ff7b00/ffffff?text=Manager"
+                                    alt="Sports Manager" class="interview-avatar">
+                                <div class="interview-meta">
+                                    <h3 class="interview-subject">Colbin Benjamin</h3>
+                                    <p class="interview-role">Football Manager - Brave Warriors</p>
+                                    <span class="interview-date"><i class="fas fa-calendar"></i> 10 Nov 2025</span>
+                                </div>
+                            </div>
+                            <div class="interview-content">
+                                <h4 class="interview-title">"Managing the Brave Warriors Legacy"</h4>
+                                <p class="interview-excerpt">Coach Colbin Benjamin talks about managing Namibia's
+                                    national football team, tournament success, and the future of Namibian football.</p>
+                                <div class="interview-excerpt-list">
+                                    <ul>
+                                        <li>Squad development strategy</li>
+                                        <li>Memorable tournament moments</li>
+                                        <li>Youth football pipeline</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-primary">Read Full Interview</button>
+                            </div>
+                        </article>
+                    </section>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar-column">
+                    <!-- Interview Categories -->
+                    <section class="categories-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-list"></i>
+                            Categories
+                        </h3>
+                        <ul class="categories-list">
+                            <li class="category-item active"><a href="#"><i class="fas fa-star"></i> All Interviews</a>
+                            </li>
+                            <li class="category-item"><a href="#"><i class="fas fa-user"></i> Athletes</a></li>
+                            <li class="category-item"><a href="#"><i class="fas fa-users"></i> Coaches</a></li>
+                            <li class="category-item"><a href="#"><i class="fas fa-graduation-cap"></i> Managers</a>
+                            </li>
+                            <li class="category-item"><a href="#"><i class="fas fa-trophy"></i> Winners</a></li>
+                        </ul>
+                    </section>
+
+                    <!-- Featured Interview -->
+                    <section class="featured-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-star"></i>
+                            Featured This Week
+                        </h3>
+                        <div class="featured-interview">
+                            <img src="https://via.placeholder.com/100%/ff7b00/ffffff?text=Featured"
+                                alt="Featured interview">
+                            <h4>Shalulile Petrus</h4>
+                            <p>"My Journey to International Football"</p>
+                            <button class="btn btn-primary">Watch Video</button>
+                        </div>
+                    </section>
+
+                    <!-- Upcoming Interviews -->
+                    <section class="upcoming-interviews">
+                        <h3 class="widget-title">
+                            <i class="fas fa-calendar-alt"></i>
+                            Coming Soon
+                        </h3>
+                        <ul class="coming-list">
+                            <li class="coming-item">
+                                <span class="coming-date">28 Nov</span>
+                                <p>Raquel Get - Tennis Star</p>
+                            </li>
+                            <li class="coming-item">
+                                <span class="coming-date">02 Dec</span>
+                                <p>Gerhard Erasmus - Cricket Captain</p>
+                            </li>
+                            <li class="coming-item">
+                                <span class="coming-date">05 Dec</span>
+                                <p>Olympic Team Directors</p>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <!-- Newsletter -->
+                    <section class="newsletter-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-envelope"></i>
+                            Interview Updates
+                        </h3>
+                        <p class="newsletter-text">Get the latest interviews and exclusive content.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" class="newsletter-input">
+                            <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                        </form>
+                    </section>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

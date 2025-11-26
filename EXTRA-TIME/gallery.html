@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NamibiaSports - Photo Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pages-styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-wrapper">
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="menuToggle" title="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar-nav" id="sidebar">
+            <div class="logo-compact">
+                <i class="fas fa-futbol"></i>
+                NamibiaSports
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="headlines.html" class="nav-item">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Headlines</span>
+                </a>
+                <a href="gallery.html" class="nav-item active">
+                    <i class="fas fa-images"></i>
+                    <span>Gallery</span>
+                </a>
+                <a href="players.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Players</span>
+                </a>
+                <a href="teams.html" class="nav-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Teams</span>
+                </a>
+                <a href="stats.html" class="nav-item">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Statistics</span>
+                </a>
+                <a href="community.html" class="nav-item">
+                    <i class="fas fa-users-cog"></i>
+                    <span>Community</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content-area">
+            <!-- Header -->
+            <header class="main-header">
+                <div class="header-top">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search photos...">
+                    </div>
+                    <div class="header-icons">
+                        <button class="icon-btn" title="Notifications">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-badge">5</span>
+                        </button>
+                        <button class="icon-btn" title="Profile">
+                            <i class="fas fa-user-circle"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Hero Section -->
+            <section class="hero-banner">
+                <div class="hero-content">
+                    <div class="hero-label">Photo Gallery</div>
+                    <h1 class="hero-title">Namibian Sports Moments</h1>
+                    <p class="hero-excerpt">Capture the action and emotion from Namibia's greatest sporting
+                        achievements.</p>
+                </div>
+            </section>
+
+            <!-- Main Content -->
+            <div class="content-container">
+                <div class="main-content-column">
+                    <!-- Gallery Filter -->
+                    <div class="filter-options">
+                        <button class="filter-btn active">All Sports</button>
+                        <button class="filter-btn">Football</button>
+                        <button class="filter-btn">Rugby</button>
+                        <button class="filter-btn">Athletics</button>
+                        <button class="filter-btn">Cricket</button>
+                        <button class="filter-btn">Basketball</button>
+                    </div>
+
+                    <!-- Photo Grid -->
+                    <section class="gallery-grid">
+                        <article class="gallery-item">
+                            <div class="gallery-image">
+                                <img src="https://via.placeholder.com/320x240/ff7b00/ffffff?text=Football+Match"
+                                    alt="Football match action">
+                                <div class="gallery-overlay">
+                                    <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                                </div>
+                            </div>
+                            <div class="gallery-info">
+                                <h3>Brave Warriors Victory</h3>
+                                <p class="photo-date">25 Nov 2025</p>
+                                <span class="sport-badge">Football</span>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item">
+                            <div class="gallery-image">
+                                <img src="https://via.placeholder.com/320x240/ff7b00/ffffff?text=Rugby+Action"
+                                    alt="Rugby action">
+                                <div class="gallery-overlay">
+                                    <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                                </div>
+                            </div>
+                            <div class="gallery-info">
+                                <h3>Welwitschias Test Match</h3>
+                                <p class="photo-date">22 Nov 2025</p>
+                                <span class="sport-badge">Rugby</span>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item">
+                            <div class="gallery-image">
+                                <img src="https://via.placeholder.com/320x240/ff7b00/ffffff?text=Athletics"
+                                    alt="Athletics race">
+                                <div class="gallery-overlay">
+                                    <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                                </div>
+                            </div>
+                            <div class="gallery-info">
+                                <h3>Christine Mboma Sprint</h3>
+                                <p class="photo-date">20 Nov 2025</p>
+                                <span class="sport-badge">Athletics</span>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item">
+                            <div class="gallery-image">
+                                <img src="https://via.placeholder.com/320x240/ff7b00/ffffff?text=Cricket"
+                                    alt="Cricket batting">
+                                <div class="gallery-overlay">
+                                    <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                                </div>
+                            </div>
+                            <div class="gallery-info">
+                                <h3>Eagles Cricket Challenge</h3>
+                                <p class="photo-date">18 Nov 2025</p>
+                                <span class="sport-badge">Cricket</span>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item">
+                            <div class="gallery-image">
+                                <img src="https://via.placeholder.com/320x240/ff7b00/ffffff?text=Basketball"
+                                    alt="Basketball dunking">
+                                <div class="gallery-overlay">
+                                    <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                                </div>
+                            </div>
+                            <div class="gallery-info">
+                                <h3>Basketball Championship</h3>
+                                <p class="photo-date">15 Nov 2025</p>
+                                <span class="sport-badge">Basketball</span>
+                            </div>
+                        </article>
+
+                        <article class="gallery-item">
+                            <div class="gallery-image">
+                                <img src="https://via.placeholder.com/320x240/ff7b00/ffffff?text=Team+Celebration"
+                                    alt="Team celebration">
+                                <div class="gallery-overlay">
+                                    <button class="gallery-btn"><i class="fas fa-expand"></i></button>
+                                </div>
+                            </div>
+                            <div class="gallery-info">
+                                <h3>Victory Celebration</h3>
+                                <p class="photo-date">12 Nov 2025</p>
+                                <span class="sport-badge">Football</span>
+                            </div>
+                        </article>
+                    </section>
+
+                    <!-- Load More -->
+                    <button class="load-more-btn">
+                        <i class="fas fa-spinner"></i>
+                        Load More Photos
+                    </button>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar-column">
+                    <!-- Recent Albums -->
+                    <section class="albums-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-images"></i>
+                            Recent Albums
+                        </h3>
+                        <ul class="albums-list">
+                            <li class="album-item">
+                                <span class="album-icon"><i class="fas fa-folder-open"></i></span>
+                                <div>
+                                    <p class="album-name">AFCON Qualifiers</p>
+                                    <span class="album-count">45 photos</span>
+                                </div>
+                            </li>
+                            <li class="album-item">
+                                <span class="album-icon"><i class="fas fa-folder-open"></i></span>
+                                <div>
+                                    <p class="album-name">Rugby Tournament</p>
+                                    <span class="album-count">32 photos</span>
+                                </div>
+                            </li>
+                            <li class="album-item">
+                                <span class="album-icon"><i class="fas fa-folder-open"></i></span>
+                                <div>
+                                    <p class="album-name">Athletics Records</p>
+                                    <span class="album-count">28 photos</span>
+                                </div>
+                            </li>
+                            <li class="album-item">
+                                <span class="album-icon"><i class="fas fa-folder-open"></i></span>
+                                <div>
+                                    <p class="album-name">Cricket League</p>
+                                    <span class="album-count">56 photos</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <!-- Popular Photos -->
+                    <section class="popular-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-heart"></i>
+                            Most Liked
+                        </h3>
+                        <ul class="popular-list">
+                            <li class="popular-item">
+                                <span class="rank">1</span>
+                                <p>Shalulile Hat-trick Goal</p>
+                                <span class="likes"><i class="fas fa-heart"></i> 2.5K</span>
+                            </li>
+                            <li class="popular-item">
+                                <span class="rank">2</span>
+                                <p>Christine Mboma Victory</p>
+                                <span class="likes"><i class="fas fa-heart"></i> 1.8K</span>
+                            </li>
+                            <li class="popular-item">
+                                <span class="rank">3</span>
+                                <p>Rugby Try Celebration</p>
+                                <span class="likes"><i class="fas fa-heart"></i> 1.5K</span>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <!-- Newsletter -->
+                    <section class="newsletter-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-envelope"></i>
+                            Photo Updates
+                        </h3>
+                        <p class="newsletter-text">Get the latest sports photos delivered to your inbox.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" class="newsletter-input">
+                            <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                        </form>
+                    </section>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

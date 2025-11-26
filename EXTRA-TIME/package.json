@@ -1,0 +1,27 @@
+{
+    "name": "namibia-sports",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "python -m http.server 8000",
+        "test": "jest",
+        "lint": "eslint \"**/*.js\" --max-warnings=0",
+        "format": "prettier --write \"**/*.{js,css,html,json}\"",
+        "stylelint": "stylelint \"**/*.css\" --allow-empty-input",
+        "build": "esbuild script.js --bundle --minify --outfile=dist/script.js",
+        "preview": "npx http-server -p 8000"
+    },
+    "devDependencies": {
+        "@axe-core/playwright": "^4.6.0",
+        "@playwright/test": "^1.36.0",
+        "eslint": "^8.0.0",
+        "esbuild": "^0.17.0",
+        "gh-pages": "^4.0.0",
+        "jest": "^29.0.0",
+        "jsdom": "^21.0.0",
+        "prettier": "^2.8.0",
+        "playwright": "^1.36.0",
+        "stylelint": "^14.0.0",
+        "stylelint-config-standard": "^29.0.0"
+    }
+}

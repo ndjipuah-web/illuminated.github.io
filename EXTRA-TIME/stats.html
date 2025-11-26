@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NamibiaSports - Statistics</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pages-styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-wrapper">
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="menuToggle" title="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar-nav" id="sidebar">
+            <div class="logo-compact">
+                <i class="fas fa-futbol"></i>
+                NamibiaSports
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="headlines.html" class="nav-item">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Headlines</span>
+                </a>
+                <a href="players.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Players</span>
+                </a>
+                <a href="teams.html" class="nav-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Teams</span>
+                </a>
+                <a href="stats.html" class="nav-item active">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Statistics</span>
+                </a>
+                <a href="community.html" class="nav-item">
+                    <i class="fas fa-users-cog"></i>
+                    <span>Community</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content-area">
+            <!-- Header -->
+            <header class="main-header">
+                <div class="header-top">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search statistics...">
+                    </div>
+                    <div class="header-icons">
+                        <button class="icon-btn" title="Notifications">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-badge">3</span>
+                        </button>
+                        <button class="icon-btn" title="Profile">
+                            <i class="fas fa-user-circle"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Hero Section -->
+            <section class="hero-banner">
+                <div class="hero-content">
+                    <div class="hero-label">Sports Analytics</div>
+                    <h1 class="hero-title">Namibia Sports Statistics</h1>
+                    <p class="hero-excerpt">In-depth statistics and analytics for all Namibian sports teams and
+                        athletes.</p>
+                </div>
+            </section>
+
+            <!-- Main Content -->
+            <div class="content-container">
+                <div class="main-content-column">
+                    <!-- Statistics Cards -->
+                    <section class="stats-section">
+                        <h2 class="section-title">
+                            <i class="fas fa-chart-bar"></i>
+                            Performance Metrics
+                        </h2>
+                        <div class="stats-grid">
+                            <article class="stat-card">
+                                <div class="stat-header football">
+                                    <h3>Football</h3>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-item">
+                                        <span class="label">Matches Played</span>
+                                        <span class="value">127</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Wins</span>
+                                        <span class="value">34</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Draws</span>
+                                        <span class="value">29</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Goals Scored</span>
+                                        <span class="value">98</span>
+                                    </div>
+                                    <div class="progress">
+                                        <span>Win Rate: 26.8%</span>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 26.8%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="stat-card">
+                                <div class="stat-header rugby">
+                                    <h3>Rugby</h3>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-item">
+                                        <span class="label">Test Matches</span>
+                                        <span class="value">125</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Wins</span>
+                                        <span class="value">52</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Losses</span>
+                                        <span class="value">68</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Tries Scored</span>
+                                        <span class="value">287</span>
+                                    </div>
+                                    <div class="progress">
+                                        <span>Win Rate: 41.6%</span>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 41.6%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="stat-card">
+                                <div class="stat-header cricket">
+                                    <h3>Cricket</h3>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-item">
+                                        <span class="label">ODI Matches</span>
+                                        <span class="value">98</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Wins</span>
+                                        <span class="value">31</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Average Score</span>
+                                        <span class="value">156</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Wickets Taken</span>
+                                        <span class="value">287</span>
+                                    </div>
+                                    <div class="progress">
+                                        <span>Win Rate: 31.6%</span>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 31.6%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="stat-card">
+                                <div class="stat-header basketball">
+                                    <h3>Basketball</h3>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-item">
+                                        <span class="label">Games Played</span>
+                                        <span class="value">65</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Wins</span>
+                                        <span class="value">23</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Avg. Points</span>
+                                        <span class="value">72.4</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Championships</span>
+                                        <span class="value">2</span>
+                                    </div>
+                                    <div class="progress">
+                                        <span>Win Rate: 35.4%</span>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 35.4%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="stat-card">
+                                <div class="stat-header athletics">
+                                    <h3>Athletics</h3>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-item">
+                                        <span class="label">Medals Won</span>
+                                        <span class="value">23</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Gold Medals</span>
+                                        <span class="value">8</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Records Set</span>
+                                        <span class="value">6</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Athletes</span>
+                                        <span class="value">50+</span>
+                                    </div>
+                                    <div class="progress">
+                                        <span>Success Rate: 45%</span>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 45%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="stat-card">
+                                <div class="stat-header tennis">
+                                    <h3>Tennis</h3>
+                                </div>
+                                <div class="stat-content">
+                                    <div class="stat-item">
+                                        <span class="label">ATP/WTA Ranking</span>
+                                        <span class="value">Top 500</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Titles Won</span>
+                                        <span class="value">12</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Grand Slams</span>
+                                        <span class="value">3</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="label">Active Players</span>
+                                        <span class="value">8</span>
+                                    </div>
+                                    <div class="progress">
+                                        <span>Career Avg: 58%</span>
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 58%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar-column">
+                    <!-- Key Statistics -->
+                    <section class="key-stats-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-star"></i>
+                            Key Highlights
+                        </h3>
+                        <ul class="highlights-list">
+                            <li><strong>3</strong> Olympic Medals</li>
+                            <li><strong>127</strong> International Football Matches</li>
+                            <li><strong>125</strong> Rugby Test Matches</li>
+                            <li><strong>98</strong> Cricket ODI Matches</li>
+                            <li><strong>23</strong> World Records</li>
+                            <li><strong>50+</strong> Elite Athletes</li>
+                        </ul>
+                    </section>
+
+                    <!-- Historical Data -->
+                    <section class="history-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-history"></i>
+                            Historical Facts
+                        </h3>
+                        <ul class="history-list">
+                            <li>
+                                <span class="year">1990</span>
+                                <p>Brave Warriors first international match</p>
+                            </li>
+                            <li>
+                                <span class="year">1992</span>
+                                <p>First Olympic participation</p>
+                            </li>
+                            <li>
+                                <span class="year">2020</span>
+                                <p>Christine Mboma's Olympic silver</p>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <!-- Newsletter -->
+                    <section class="newsletter-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-envelope"></i>
+                            Stay Updated
+                        </h3>
+                        <p class="newsletter-text">Get monthly sports statistics and analytics.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" class="newsletter-input">
+                            <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                        </form>
+                    </section>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

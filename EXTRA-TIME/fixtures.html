@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fixtures & Scores - NamibiaSports</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-wrapper">
+        <button class="mobile-menu-toggle" id="menuToggle" title="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <aside class="sidebar-nav" id="sidebar">
+            <div class="logo-compact">
+                <i class="fas fa-futbol"></i>
+                NamibiaSports
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="headlines.html" class="nav-item">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Headlines</span>
+                </a>
+                <a href="latest-news.html" class="nav-item">
+                    <i class="fas fa-star"></i>
+                    <span>Latest News</span>
+                </a>
+                <a href="most-watched.html" class="nav-item">
+                    <i class="fas fa-fire"></i>
+                    <span>Most Watched</span>
+                </a>
+                <a href="fixtures.html" class="nav-item active">
+                    <i class="fas fa-calendar"></i>
+                    <span>Fixtures</span>
+                </a>
+                <a href="extra-time-tv.html" class="nav-item">
+                    <i class="fas fa-tv"></i>
+                    <span>Extra-Time TV</span>
+                </a>
+                <a href="community.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Community</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="main-content-area">
+            <header class="main-header">
+                <div class="header-top">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search headlines, athletes, fixtures...">
+                    </div>
+                    <div class="header-icons">
+                        <button class="icon-btn" title="Notifications">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-badge">3</span>
+                        </button>
+                        <button class="icon-btn" title="Profile">
+                            <i class="fas fa-user-circle"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <section class="hero-banner">
+                <div class="hero-content">
+                    <div class="hero-label">Fixtures</div>
+                    <h1 class="hero-title">Fixtures & Scores</h1>
+                    <p class="hero-excerpt">Upcoming matches and recent results across sports.</p>
+                </div>
+            </section>
+
+            <div class="content-container">
+                <div class="main-content-column">
+                    <section class="live-scores">
+                        <h2 class="section-title">Live Matches</h2>
+                        <div class="live-match">
+                            <div class="teams">
+                                <div class="team">
+                                    <img src="https://via.placeholder.com/30/ff7b00/000000?text=AS" alt="African Stars"
+                                        class="team-logo">
+                                    <span>African Stars</span>
+                                </div>
+                                <div class="match-score">3 - 1</div>
+                                <div class="team">
+                                    <span>Black Africa</span>
+                                    <img src="https://via.placeholder.com/30/0000ff/ffffff?text=BA" alt="Black Africa"
+                                        class="team-logo">
+                                </div>
+                            </div>
+                            <div class="match-status">
+                                <span class="match-time">75'</span>
+                                <span>Second Half</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="upcoming-fixtures">
+                        <div class="section-header">
+                            <h2 class="section-title">Upcoming Fixtures</h2>
+                            <select class="section-dropdown" aria-label="Filter sport type">
+                                <option>All Sports</option>
+                                <option>Football</option>
+                                <option>Rugby</option>
+                                <option>Basketball</option>
+                                <option>Cricket</option>
+                            </select>
+                        </div>
+
+                        <div class="fixtures-list">
+                            <div class="fixture-card">
+                                <div class="fixture-header">
+                                    <span class="league-name">Namibia Premier League</span>
+                                    <span class="fixture-date">Saturday, Nov 25</span>
+                                </div>
+                                <div class="fixture-content">
+                                    <div class="team home-team">
+                                        <img src="https://via.placeholder.com/40/ff7b00/000000?text=AS"
+                                            alt="African Stars" class="team-logo">
+                                        <span class="team-name">African Stars</span>
+                                    </div>
+                                    <div class="match-info">
+                                        <span class="match-time">15:00</span>
+                                        <span class="venue">Sam Nujoma Stadium</span>
+                                    </div>
+                                    <div class="team away-team">
+                                        <span class="team-name">Black Africa</span>
+                                        <img src="https://via.placeholder.com/40/0000ff/ffffff?text=BA"
+                                            alt="Black Africa" class="team-logo">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="recent-results">
+                        <div class="section-header">
+                            <h2 class="section-title">Recent Results</h2>
+                        </div>
+                        <div class="results-table">
+                            <table class="fixtures-table">
+                                <thead>
+                                    <tr>
+                                        <th>Match</th>
+                                        <th>Score</th>
+                                        <th>Date</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>African Stars vs Orlando Pirates</td>
+                                        <td>3 - 1</td>
+                                        <td>Nov 18, 2025</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Black Africa vs Civics FC</td>
+                                        <td>2 - 2</td>
+                                        <td>Nov 17, 2025</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+                <footer class="main-footer">
+                    <div class="footer-content">
+                        <div class="footer-section">
+                            <h4 class="footer-title">NamibiaSports</h4>
+                            <p class="footer-text">Your premier destination for all Namibian sports news, highlights,
+                                and
+                                community engagement.</p>
+                        </div>
+                    </div>
+                    <div class="footer-bottom">
+                        <p>&copy; 2024 NamibiaSports. Built with ❤ for Namibian sport.</p>
+                        <p>Made by Extra-Time Team • <a href="#" class="footer-link">Contact Us</a></p>
+                    </div>
+                </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

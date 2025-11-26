@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NamibiaSports - Events</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pages-styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-wrapper">
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="menuToggle" title="Toggle menu">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar-nav" id="sidebar">
+            <div class="logo-compact">
+                <i class="fas fa-futbol"></i>
+                NamibiaSports
+            </div>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a>
+                <a href="headlines.html" class="nav-item">
+                    <i class="fas fa-newspaper"></i>
+                    <span>Headlines</span>
+                </a>
+                <a href="events.html" class="nav-item active">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Events</span>
+                </a>
+                <a href="players.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Players</span>
+                </a>
+                <a href="teams.html" class="nav-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Teams</span>
+                </a>
+                <a href="stats.html" class="nav-item">
+                    <i class="fas fa-chart-bar"></i>
+                    <span>Statistics</span>
+                </a>
+                <a href="community.html" class="nav-item">
+                    <i class="fas fa-users-cog"></i>
+                    <span>Community</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content-area">
+            <!-- Header -->
+            <header class="main-header">
+                <div class="header-top">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search events...">
+                    </div>
+                    <div class="header-icons">
+                        <button class="icon-btn" title="Notifications">
+                            <i class="fas fa-bell"></i>
+                            <span class="notification-badge">5</span>
+                        </button>
+                        <button class="icon-btn" title="Profile">
+                            <i class="fas fa-user-circle"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Hero Section -->
+            <section class="hero-banner">
+                <div class="hero-content">
+                    <div class="hero-label">Upcoming Events</div>
+                    <h1 class="hero-title">Namibia Sports Calendar</h1>
+                    <p class="hero-excerpt">Don't miss the biggest sporting events happening in Namibia and beyond.</p>
+                </div>
+            </section>
+
+            <!-- Main Content -->
+            <div class="content-container">
+                <div class="main-content-column">
+                    <!-- Upcoming Events -->
+                    <section class="events-section">
+                        <h2 class="section-title">
+                            <i class="fas fa-calendar-alt"></i>
+                            Upcoming Events
+                        </h2>
+                        <div class="events-list">
+                            <article class="event-card">
+                                <div class="event-date">
+                                    <span class="day">28</span>
+                                    <span class="month">NOV</span>
+                                </div>
+                                <div class="event-content">
+                                    <h3 class="event-title">AFCON Qualifier: Namibia vs South Africa</h3>
+                                    <p class="event-description">International football match at the Sam Nujoma Stadium.
+                                    </p>
+                                    <div class="event-info">
+                                        <span class="event-location"><i class="fas fa-map-marker-alt"></i> Sam Nujoma
+                                            Stadium</span>
+                                        <span class="event-time"><i class="fas fa-clock"></i> 19:00</span>
+                                    </div>
+                                    <button class="btn btn-primary">Get Tickets</button>
+                                </div>
+                            </article>
+
+                            <article class="event-card">
+                                <div class="event-date">
+                                    <span class="day">05</span>
+                                    <span class="month">DEC</span>
+                                </div>
+                                <div class="event-content">
+                                    <h3 class="event-title">Namibia Rugby: Test Match Series</h3>
+                                    <p class="event-description">Welwitschias face international opponents in thrilling
+                                        test matches.</p>
+                                    <div class="event-info">
+                                        <span class="event-location"><i class="fas fa-map-marker-alt"></i> Independence
+                                            Stadium</span>
+                                        <span class="event-time"><i class="fas fa-clock"></i> 15:00</span>
+                                    </div>
+                                    <button class="btn btn-primary">Get Tickets</button>
+                                </div>
+                            </article>
+
+                            <article class="event-card">
+                                <div class="event-date">
+                                    <span class="day">12</span>
+                                    <span class="month">DEC</span>
+                                </div>
+                                <div class="event-content">
+                                    <h3 class="event-title">Cricket: T20 Championship Finals</h3>
+                                    <p class="event-description">Eagles compete for the regional T20 championship title.
+                                    </p>
+                                    <div class="event-info">
+                                        <span class="event-location"><i class="fas fa-map-marker-alt"></i> Old Mutual
+                                            Sports Complex</span>
+                                        <span class="event-time"><i class="fas fa-clock"></i> 14:00</span>
+                                    </div>
+                                    <button class="btn btn-primary">Get Tickets</button>
+                                </div>
+                            </article>
+
+                            <article class="event-card">
+                                <div class="event-date">
+                                    <span class="day">18</span>
+                                    <span class="month">DEC</span>
+                                </div>
+                                <div class="event-content">
+                                    <h3 class="event-title">Namibia Basketball League Finals</h3>
+                                    <p class="event-description">Championship game for the NBL title.</p>
+                                    <div class="event-info">
+                                        <span class="event-location"><i class="fas fa-map-marker-alt"></i> Hage Geingob
+                                            Sports Arena</span>
+                                        <span class="event-time"><i class="fas fa-clock"></i> 18:00</span>
+                                    </div>
+                                    <button class="btn btn-primary">Get Tickets</button>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <!-- Past Events -->
+                    <section class="events-section">
+                        <h2 class="section-title">
+                            <i class="fas fa-history"></i>
+                            Recent Events
+                        </h2>
+                        <div class="past-events-list">
+                            <article class="past-event-item">
+                                <div class="past-event-badge">Completed</div>
+                                <h3>Namibia vs Angola - Football Friendly</h3>
+                                <p class="event-result">Final Score: 2-1</p>
+                                <span class="event-date-small">20 Nov 2025</span>
+                            </article>
+
+                            <article class="past-event-item">
+                                <div class="past-event-badge">Completed</div>
+                                <h3>Regional Athletics Championships</h3>
+                                <p class="event-result">4 Medals Won</p>
+                                <span class="event-date-small">15 Nov 2025</span>
+                            </article>
+
+                            <article class="past-event-item">
+                                <div class="past-event-badge">Completed</div>
+                                <h3>Cricket: ODI Match vs Kenya</h3>
+                                <p class="event-result">Victory: Eagles Won</p>
+                                <span class="event-date-small">10 Nov 2025</span>
+                            </article>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar-column">
+                    <!-- Upcoming This Week -->
+                    <section class="upcoming-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-clock"></i>
+                            This Week
+                        </h3>
+                        <ul class="upcoming-list">
+                            <li class="upcoming-item">
+                                <span class="date">28 Nov</span>
+                                <p>Football vs South Africa</p>
+                            </li>
+                            <li class="upcoming-item">
+                                <span class="date">30 Nov</span>
+                                <p>Basketball - League Match</p>
+                            </li>
+                        </ul>
+                    </section>
+
+                    <!-- Calendar -->
+                    <section class="calendar-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-calendar"></i>
+                            Calendar
+                        </h3>
+                        <div class="mini-calendar">
+                            <div class="calendar-nav">
+                                <button class="prev">‹</button>
+                                <span class="current-month">December 2025</span>
+                                <button class="next">›</button>
+                            </div>
+                            <div class="calendar-days">
+                                <div class="day-header">Sun</div>
+                                <div class="day-header">Mon</div>
+                                <div class="day-header">Tue</div>
+                                <div class="day-header">Wed</div>
+                                <div class="day-header">Thu</div>
+                                <div class="day-header">Fri</div>
+                                <div class="day-header">Sat</div>
+                                <!-- Calendar days would be generated by JS -->
+                                <div class="day-cell">1</div>
+                                <div class="day-cell">2</div>
+                                <div class="day-cell">3</div>
+                                <div class="day-cell">4</div>
+                                <div class="day-cell event-day">5</div>
+                                <div class="day-cell">6</div>
+                                <div class="day-cell">7</div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Newsletter -->
+                    <section class="newsletter-widget">
+                        <h3 class="widget-title">
+                            <i class="fas fa-envelope"></i>
+                            Event Alerts
+                        </h3>
+                        <p class="newsletter-text">Get notified about upcoming sports events.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email" class="newsletter-input">
+                            <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                        </form>
+                    </section>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
